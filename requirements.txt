@@ -1,0 +1,15 @@
+# Claude Agent SDK (bundles the Claude Code binary it drives).
+# >= 0.2.140 is needed for ResultError, which main.py catches.
+claude-agent-sdk>=0.2.140
+
+# The SDK does not read .env files on its own; main.py loads one with this.
+python-dotenv>=1.0
+
+# Research tools (research_tools.py): Tavily web search, PDF downloads, PDF text.
+tavily-python>=0.8.5
+httpx>=0.27
+pypdf>=5.0
+
+# Web interface (app.py). The [pdf] extra adds the st.pdf viewer component.
+# Streamlit 1.66+ needs Python 3.11, so on this Python 3.10 venv pip picks 1.65.
+streamlit[pdf]>=1.52

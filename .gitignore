@@ -361,3 +361,16 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Python virtual environment and local secrets (research agent)
+.venv/
+.env
+
+# Working folder for the research agent (its sessions are saved by Claude Code)
+.agent_sessions/
+
+# PDFs downloaded by the research agent's download_pdfs tool
+papers/
+
+# Autonomous research runs: brief, plan, report and run record for each run
+research_runs/

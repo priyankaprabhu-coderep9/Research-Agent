@@ -1,0 +1,28 @@
+# Streamlit settings for the web interface (streamlit run app.py).
+
+[server]
+# Only this computer can open the app. It spends your API credits, so don't
+# expose it without protection: see "Deploying the web interface" in README.md.
+address = "localhost"
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5FA"
+textColor = "#1E2132"
+linkColor = "#4338CA"
+borderColor = "#E4E6EF"
+baseRadius = "medium"
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#F8F8FC"
+secondaryBackgroundColor = "#EEEFF7"
